@@ -9,7 +9,7 @@ A premium, fully responsive, multi-page web application designed to showcase reg
 The landing page establishes the visual design token system of the platform. It features a cinematic, fluid hero banner, structured cultural overviews, and interactive preview cards for top destinations.
 
 <p align="center">
-  <img src="assets/screenshots/home-desktop.png" alt="Desktop Landing Page Hub" width="800">
+  <img src="home-desktop.png" alt="Desktop Landing Page Hub" width="800">
   <br>
 </p>
 
@@ -17,7 +17,7 @@ The landing page establishes the visual design token system of the platform. It 
 Built entirely using a two-dimensional layout engine, this page showcases regional spots in a beautiful masonry style. Clicking any card intercepts default behavior to launch an optimized modal layout without page shifting.
 
 <p align="center">
-  <img src="assets/screenshots/destinations-grid.png" alt="Destinations Grid View" width="49%">
+  <img src="destinations-grid.png" alt="Destinations Grid View" width="49%">
   
   <br>
   
@@ -27,7 +27,7 @@ Built entirely using a two-dimensional layout engine, this page showcases region
 The core logical component of the platform. It acts as an in-browser dashboard app where users match duration bounds and vacation style checkboxes to instantly trigger array filtering models.
 
 <p align="center">
-  <img src="assets/screenshots/itinerary-planner.png" alt="Dynamic Filtering Walkthrough" width="800">
+  <img src="itinerary-planner.png" alt="Dynamic Filtering Walkthrough" width="800">
   <br>
   
 </p>
@@ -36,7 +36,7 @@ The core logical component of the platform. It acts as an in-browser dashboard a
 A robust communication channel enforcing input integrity. The interface provides real-time state changes and explicit error indicators for bad formatting models before transmission.
 
 <p align="center">
-  <img src="assets/screenshots/booking-validation.png" alt="Form Validation Interface States" width="600">
+  <img src="booking-validation.png" alt="Form Validation Interface States" width="600">
   <br>
   
 </p>
