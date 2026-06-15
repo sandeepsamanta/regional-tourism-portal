@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Tour | Explore Bengal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Explore<span>Bengal</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="planner.html">Itinerary Planner</a></li>
+                <li><a href="contact.html" class="active">Book a Tour</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="header-overlay"></div>
+        <div class="header-content">
+            <h1>Book Your Bengal Adventure</h1>
+            <p>Have questions or ready to secure a guided tour? Complete our validation form below, and our local travel experts will get in touch.</p>
+        </div>
+    </header>
+
+    <main class="contact-main">
+        <section class="section-container">
+            <div class="contact-grid">
+                
+                <div class="contact-info-panel">
+                    <h2>Get In Touch Directly</h2>
+                    <p class="panel-desc">Skip the form if you prefer reaching out to our central desks immediately via standard communication corridors.</p>
+                    
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="info-text">
+                            <h4>Central Operations Hub</h4>
+                            <p>12, Jawaharlal Nehru Road, Esplanade, Kolkata, WB, 700013</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="info-text">
+                            <h4>24/7 Concierge Hotline</h4>
+                            <p>+91 (33) 2254-8900 / +91 98300 12345</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="info-text">
+                            <h4>Inquiries & Support Email</h4>
+                            <p>concierge@explorebengal.gov.in</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-panel">
+                    <h2>Secure Your Guided Tour</h2>
+                    
+                    <form id="booking-form" novalidate>
+                        
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-user input-icon"></i>
+                                <input type="text" id="fullName" placeholder="e.g., Sourav Ganguly">
+                            </div>
+                            <span class="error-message" id="nameError">Name must be at least 3 characters long.</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-envelope input-icon"></i>
+                                <input type="email" id="email" placeholder="e.g., explorer@example.com">
+                            </div>
+                            <span class="error-message" id="emailError">Please enter a valid email structural syntax.</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Mobile Number</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-phone input-icon"></i>
+                                <input type="tel" id="phone" placeholder="e.g., 9830098300">
+                            </div>
+                            <span class="error-message" id="phoneError">Please enter a valid 10-digit Indian phone number.</span>
+                        </div>
+
+                        <div class="form-row-split">
+                            <div class="form-group">
+                                <label for="travelDate">Target Travel Date</label>
+                                <div class="input-wrapper">
+                                    <input type="date" id="travelDate">
+                                </div>
+                                <span class="error-message" id="dateError">Travel date cannot be set in the past.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="guestCount">Total Guests</label>
+                                <div class="input-wrapper">
+                                    <select id="guestCount">
+                                        <option value="1">1 Explorer</option>
+                                        <option value="2">2 Explorers</option>
+                                        <option value="3-5">3 - 5 Explorers</option>
+                                        <option value="6+">Corporate / Large Group (6+)</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tourDestination">Primary Destination Package</label>
+                            <div class="input-wrapper">
+                                <select id="tourDestination">
+                                    <option value="darjeeling">Darjeeling Himalayan Retreat</option>
+                                    <option value="sundarbans">Sundarbans Mangrove Safari</option>
+                                    <option value="kolkata">Kolkata Architectural Heritage</option>
+                                    <option value="bishnupur">Bishnupur Terracotta Historical</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            Submit Secure Reservation <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    
+                    <div id="success-banner" class="success-banner">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <h3>Reservation Request Validated!</h3>
+                        <p>Our database engine has securely logged your parameters. A booking representative will coordinate details within 24 hours.</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Explore<span>Bengal</span></a>
+                <p>Your curated computational travel guide to exploring the rich diversity of West Bengal's geography and culture.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="planner.html">Itinerary Planner</a></li>
+                    <li><a href="contact.html">Book a Tour</a></li>
+                </ul>
+            </div>
+            <div class="footer-socials">
+                <h4>Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Explore Bengal. Built from scratch for modern portfolios.</p>
+        </div>
+    </footer>
+
+    <script src="js/contact.js"></script>
+</body>
+</html>

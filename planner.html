@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Itinerary Planner | Explore Bengal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Explore<span>Bengal</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="planner.html" class="active">Itinerary Planner</a></li>
+                <li><a href="contact.html">Book a Tour</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="header-overlay"></div>
+        <div class="header-content">
+            <h1>Dynamic Itinerary Planner</h1>
+            <p>Customize your ideal West Bengal getaway. Select your timeframe and areas of interest to instantly compute a day-by-day blueprint.</p>
+        </div>
+    </header>
+
+    <main class="planner-main">
+        <section class="section-container">
+            <div class="planner-layout-grid">
+                
+                <div class="planner-sidebar-panel">
+                    <h2>Select Preferences</h2>
+                    <form id="itinerary-form">
+                        
+                        <div class="form-group">
+                            <label for="trip-duration">Trip Duration</label>
+                            <div class="input-wrapper">
+                                <select id="trip-duration" required>
+                                    <option value="3">Short Weekend Escape (3 Days)</option>
+                                    <option value="5" selected>Comprehensive Discovery (5 Days)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="target-region">Target Zone</label>
+                            <div class="input-wrapper">
+                                <select id="target-region" required>
+                                    <option value="north">North Bengal (Himalayan Range)</option>
+                                    <option value="south">South & Coastal Bengal (Forests & Beaches)</option>
+                                    <option value="urban">Kolkata & Rarh Heritage (Culture & History)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Areas of Interest</label>
+                            <div class="checkbox-group-wrapper">
+                                
+                                <label class="checkbox-container">
+                                    <input type="checkbox" name="interests" value="nature" checked>
+                                    <span class="checkmark"></span>
+                                    <i class="fa-solid fa-tree icon-muted"></i> Nature & Wildlife
+                                </label>
+                                
+                                <label class="checkbox-container">
+                                    <input type="checkbox" name="interests" value="history" checked>
+                                    <span class="checkmark"></span>
+                                    <i class="fa-solid fa-monument icon-muted"></i> History & Archeology
+                                </label>
+                                
+                                <label class="checkbox-container">
+                                    <input type="checkbox" name="interests" value="culture">
+                                    <span class="checkmark"></span>
+                                    <i class="fa-solid fa-gopuram icon-muted"></i> Art, Music & Literature
+                                </label>
+                                
+                                <label class="checkbox-container">
+                                    <input type="checkbox" name="interests" value="adventure">
+                                    <span class="checkmark"></span>
+                                    <i class="fa-solid fa-person-hiking icon-muted"></i> Adventure & Trekking
+                                </label>
+                                
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            Generate My Plan <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="planner-output-panel">
+                    <div id="planner-placeholder" class="planner-placeholder">
+                        <i class="fa-solid fa-route icon-placeholder"></i>
+                        <h3>Your Itinerary Awaits</h3>
+                        <p>Adjust the tracking parameters on the left and click generate. Our JavaScript logic layer will evaluate the constraints and map out an interactive schedule array instantly.</p>
+                    </div>
+
+                    <div id="itinerary-timeline" class="itinerary-timeline hidden">
+                        <div class="timeline-header">
+                            <h2 id="generated-title">Your 5-Day Custom Itinerary</h2>
+                            <span id="generated-badge" class="badge">North Bengal Focus</span>
+                        </div>
+                        
+                        <div id="timeline-events-container">
+                            </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Explore<span>Bengal</span></a>
+                <p>Your curated computational travel guide to exploring the rich diversity of West Bengal's geography and culture.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="planner.html">Itinerary Planner</a></li>
+                    <li><a href="contact.html">Book a Tour</a></li>
+                </ul>
+            </div>
+            <div class="footer-socials">
+                <h4>Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Explore Bengal. Built from scratch for modern portfolios.</p>
+        </div>
+    </footer>
+
+    <script src="js/planner.js"></script>
+</body>
+</html>
